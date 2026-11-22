@@ -27,6 +27,7 @@ Sistemas web, sites e ferramentas criados e mantidos por mim. Todos estão no ar
 | Projeto | O que faz | No ar | Código |
 |---|---|---|---|
 | **Praga Vermelha RPG** | Painel do sistema de RPG: fichas, campanhas, tabletop e regras | [praga-vermelha.websight.com.br](https://praga-vermelha.websight.com.br/) | [Praga-Vermelha-Painel](https://github.com/20252ireads0018-netizen/Praga-Vermelha-Painel) 🔒 |
+| **Praga Vermelha: Noite dos Kuros** | Jogo de Roblox do RPG: arena cooperativa contra ondas de Kuros com técnicas de maldição | Em breve no Roblox | [praga-roblox](https://github.com/20252ireads0018-netizen/praga-roblox) 🔒 |
 | **Worldbuilder** | Criação de mundos com mapas e visualização 3D | [websight.com.br/worldbuilder](https://websight.com.br/worldbuilder/) | [WorldBuilder](https://github.com/20252ireads0018-netizen/WorldBuilder) 🔒 |
 | **Te Escrevi** | Cartas de amor digitais com fotos, música e aberturas animadas | [websight.com.br/teescrevi](https://websight.com.br/teescrevi/) | [teescrevi](https://github.com/20252ireads0018-netizen/teescrevi) 🔒 |
 | **Editora Vermelha · Revenda** | Catálogo de livros e pedidos para revendedores | [websight.com.br/editora-vermelha](https://websight.com.br/editora-vermelha/) | [editora-vermelha-revenda](https://github.com/20252ireads0018-netizen/editora-vermelha-revenda) 🔒 |
