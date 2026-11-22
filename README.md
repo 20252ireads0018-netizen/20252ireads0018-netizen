@@ -20,6 +20,7 @@ Sistemas web, sites e ferramentas criados e mantidos por mim. Todos estão no ar
 | **Work Flower** | Tarefas, estudos, calendário, metas e integrações (Google, Discord, redes sociais) | [websight.com.br/work-flower](https://websight.com.br/work-flower/) | [work-flower](https://github.com/20252ireads0018-netizen/work-flower) |
 | **Artifice** | Estudos de música, medicina, engenharia, programação e gastronomia com laboratórios 3D, trilhas e ranking | [websight.com.br/artifice](https://websight.com.br/artifice/) | [artifice](https://github.com/20252ireads0018-netizen/artifice) 🔒 |
 | **Memória** | Treino de memória com trechos de clássicos e revisão espaçada | [websight.com.br/memoria](https://websight.com.br/memoria/) | [memoria](https://github.com/20252ireads0018-netizen/memoria) 🔒 |
+| **Little Writer** | App de desktop (Windows) que fica na tela e escreve com você: meta de palavras, constância, pomodoro e textos em .md | App Windows (instalador .exe) | [little-writer](https://github.com/20252ireads0018-netizen/little-writer) 🔒 |
 | **Trabalhos com IA** | Pedido, pagamento por Pix e entrega de trabalhos acadêmicos | [websight.com.br/trabalhos](https://websight.com.br/trabalhos/) | [trabalhos](https://github.com/20252ireads0018-netizen/trabalhos) 🔒 |
 
 ## Criativos e entretenimento
